@@ -47,6 +47,9 @@
       "g y": "editor::GoToTypeDefinition",
       "shift-k": "editor::Hover",
       "ctrl-n": "editor::SelectNext",
+      // move between pane items (editor tabs)
+      "ctrl-shift-l": "pane::ActivatePreviousItem",
+      "ctrl-shift-h": "pane::ActivateNextItem",
     },
   },
   {
