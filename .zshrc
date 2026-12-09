@@ -67,6 +67,13 @@ zinit snippet OMZP::command-not-found
 autoload -Uz compinit
 compinit
 
+# lazy load kubectl auto-completion
+if [[ -z $KUBECTL_COMPLETE ]]
+then
+    source <(command kubectl completion zsh)
+    KUBECTL_COMPLETE=1
+fi
+
 zinit cdreplay -q
 
 # in bash: set -o vi
